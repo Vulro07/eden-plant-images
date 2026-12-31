@@ -71,5 +71,36 @@
         "bloomWindowOverride": "Late spring to fall"
       }
     ]
+  },
+  {
+    "id": "showy_goldenrod",
+    "commonName": "Showy Goldenrod",
+    "scientificName": "Solidago speciosa",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_showy_goldenrod.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/showy_goldenrod.webp",
+    "description": "A clump-forming native perennial with tall, upright spikes of golden-yellow flowers in late summer and fall. Provides high-value nectar for late-season bees and migrating monarchs without being overly aggressive like other goldenrods.",
+    "category": "Perennial",
+    "isNative": true,
+    "sunExposure": "Full sun to partial sun",
+    "soilMoisture": "Well-draining, dry to medium",
+    "hardinessZones": "Zones 3 to 8",
+    "spacingInches": 24,
+    "matureHeight": "36-60 in",
+    "matureWidth": "24-36 in",
+    "plantingDepth": "Surface (press in)",
+    "germinationDays": "14-21 days",
+    "bloomWindow": "Late summer to fall",
+    "coldStratification": "60 days",
+    "fertilizeIntervalDays": 365,
+    "plantingNote": "Surface sow and press seeds lightly into the soil without burying them, as they need light to sprout. Sow outdoors in fall for natural cold stratification, or chill in moist sand or a paper towel for 60 days before spring planting.",
+    "careNote": "Drought-tolerant once established and prefers lean, well-draining soil. Skip heavy fertilizer to prevent tall stems from flopping. It spreads slowly by short rhizomes and can self-seed if flower heads are left for birds.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#FACC15",
+    "varieties": [
+      {
+        "id": "regular",
+        "name": "Regular"
+      }
+    ]
   }
 ]
