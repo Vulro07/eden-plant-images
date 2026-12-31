@@ -63,7 +63,7 @@
         "id": "arizona_sun",
         "name": "Arizona Sun",
         "iconUrlOverride": null,
-        "imageUrlOverride": null,
+        "imageUrlOverride": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/blanket_flower_arizona_sun.webp",
         "descriptionOverride": "A compact mounding variety with large crimson-orange blooms tipped in bright yellow. Stays neat enough for front borders and containers while still pulling in pollinators.",
         "matureHeightOverride": "8-12 in",
         "matureWidthOverride": "10-12 in",
