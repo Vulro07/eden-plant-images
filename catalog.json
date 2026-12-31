@@ -1,0 +1,75 @@
+[
+  {
+    "id": "coneflower",
+    "commonName": "Purple Coneflower",
+    "scientificName": "Echinacea purpurea",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_purpleconeflowerregular.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/purple_coneflower.webp",
+    "description": "A tough native perennial with rose-purple daisy blooms and spiky orange-brown centers. Draws butterflies and bees all summer and leaves seedheads for goldfinches in winter.",
+    "category": "Perennial",
+    "isNative": true,
+    "sunExposure": "Full sun",
+    "soilMoisture": "Well-draining, dry to medium",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 24,
+    "matureHeight": "24-48 in",
+    "matureWidth": "18-24 in",
+    "plantingDepth": "1/4 in",
+    "germinationDays": "10-21 days",
+    "bloomWindow": "Mid-summer to first frost",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 365,
+    "plantingNote": "Lightly cover seeds or press them into the soil surface. Sow outdoors in fall for natural cold treatment, or chill them in a damp paper towel in the fridge before starting in spring.",
+    "careNote": "Handles heat, humidity, and dry spells well once established. Avoid heavy fertilizer, which causes floppy stems; a light layer of compost in spring is plenty.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#C084FC",
+    "varieties": [
+      {
+        "id": "regular",
+        "name": "Regular"
+      }
+    ]
+  },
+  {
+    "id": "blanket_flower",
+    "commonName": "Blanket Flower",
+    "scientificName": "Gaillardia aristata",
+    "iconUrl": null,
+    "imageUrl": null,
+    "description": "A bright, long-blooming wildflower with red-and-yellow daisy petals that thrives in hot, sunny spots. Good for pollinator borders, poor soil, and areas that dry out quickly.",
+    "category": "Perennial",
+    "isNative": true,
+    "sunExposure": "Full sun",
+    "soilMoisture": "Well-draining, dry to medium",
+    "hardinessZones": "Zones 3 to 10",
+    "spacingInches": 18,
+    "matureHeight": "18-30 in",
+    "matureWidth": "12-24 in",
+    "plantingDepth": "Surface (press in)",
+    "germinationDays": "7-21 days",
+    "bloomWindow": "Early summer to fall",
+    "coldStratification": "None",
+    "fertilizeIntervalDays": 365,
+    "plantingNote": "Press seeds firmly onto the soil surface without burying them, since they need light to sprout. No cold treatment required, though a couple weeks in the fridge can speed things up.",
+    "careNote": "Easy to over-care for. It prefers lean soil and dry spells, so skip heavy fertilizer and just top-dress lightly with compost once in spring. Deadheading spent blooms keeps flowers coming longer.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#F97316",
+    "varieties": [
+      {
+        "id": "regular",
+        "name": "Regular"
+      },
+      {
+        "id": "arizona_sun",
+        "name": "Arizona Sun",
+        "iconUrlOverride": null,
+        "imageUrlOverride": null,
+        "descriptionOverride": "A compact mounding variety with large crimson-orange blooms tipped in bright yellow. Stays neat enough for front borders and containers while still pulling in pollinators.",
+        "matureHeightOverride": "8-12 in",
+        "matureWidthOverride": "10-12 in",
+        "spacingInchesOverride": 12,
+        "bloomWindowOverride": "Late spring to fall"
+      }
+    ]
+  }
+]
