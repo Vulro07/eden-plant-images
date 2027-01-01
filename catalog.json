@@ -112,5 +112,39 @@
         "name": "Regular"
       }
     ]
+  },
+  {
+    "id": "common_milkweed",
+    "commonName": "Common Milkweed",
+    "scientificName": "Asclepias syriaca",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_common_milkweed.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/common_milkweed.webp",
+    "description": "Fragrant dusty pink flower globes and the classic monarch host plant. Best in meadows or wild corners where it has room to roam.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast"],
+    "isAggressive": true,
+    "aggressiveNote": "Spreads hard by deep rhizomes and windborne seed. Use a container or a barrier 18 to 24 in deep to keep it out of formal beds, or clip pods before they split. Essential monarch host plant.",
+    "sunExposure": "Full sun to partial sun",
+    "soilMoisture": "Well draining, dry to medium",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 24,
+    "matureHeight": "36-60 in",
+    "matureWidth": "18-24 in",
+    "plantingDepth": "1/4 in",
+    "germinationDays": "10-21 days",
+    "bloomWindow": "Summer",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Sow 1/4 in deep. Fall sow outdoors or chill seeds in a damp paper towel for 30 days.",
+    "careNote": "Skip fertilizer. Drought tolerant once established. Leave stems up for monarchs and pollinators.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#F472B6",
+    "varieties": [
+      {
+        "id": "regular",
+        "name": "Regular"
+      }
+    ]
   }
 ]
