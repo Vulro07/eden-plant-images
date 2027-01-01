@@ -4,7 +4,7 @@
     "commonName": "Monarch Butterfly",
     "scientificName": "Danaus plexippus",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/monarch_butterfly.webp",
-    "description": "Famous migratory butterfly known for its multi-generation journey thousands of miles south each fall. Pollinates summer and autumn flowers while serving as a flagship indicator of healthy native habitat."
+    "description": "Famous migratory butterfly known for its multi generation journey thousands of miles south each fall. Pollinates summer and autumn flowers while serving as a flagship indicator of healthy native habitat."
   },
   {
     "id": "queen_butterfly",
@@ -32,35 +32,35 @@
     "commonName": "Milkweed Tussock Moth",
     "scientificName": "Euchaetes egle",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/milkweed_tussock_moth.webp",
-    "description": "Fuzzy orange, black, and white caterpillar that grows into a soft gray-winged moth. Adds biodiversity to native spaces and turns tough leaf matter into food for the broader ecosystem."
+    "description": "Fuzzy orange, black, and white caterpillar that grows into a soft gray winged moth. Adds biodiversity to native spaces and turns tough leaf matter into food for the broader ecosystem."
   },
   {
     "id": "bumblebee",
     "commonName": "Bumblebee",
     "scientificName": "Bombus spp.",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/bumblebee.webp",
-    "description": "Fuzzy, heavy-bodied native bee that can fly in cooler, cloudier weather than honeybees. Uses buzz pollination to shake pollen loose, making it one of the most efficient pollinators for gardens and crops."
+    "description": "Fuzzy, heavy bodied native bee that can fly in cooler, cloudier weather than honeybees. Uses buzz pollination to shake pollen loose, making it one of the most efficient pollinators for gardens and crops."
   },
   {
     "id": "american_goldfinch",
     "commonName": "American Goldfinch",
     "scientificName": "Spinus tristis",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/american_goldfinch.webp",
-    "description": "Bright yellow songbird that brings lively movement and birdsong to a yard year-round. Feeds mostly on seeds, helping naturally clean up spent flower heads through fall and winter."
+    "description": "Bright yellow songbird that brings lively movement and birdsong to a yard year round. Feeds mostly on seeds, helping naturally clean up spent flower heads through fall and winter."
   },
   {
     "id": "swallowtail_butterfly",
     "commonName": "Swallowtail Butterfly",
     "scientificName": "Papilio spp.",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/swallowtail_butterfly.webp",
-    "description": "Large, graceful tailed butterflies that glide easily between blooms. Great long-distance pollinators that bring striking color and motion to sunny borders."
+    "description": "Large, graceful tailed butterflies that glide easily between blooms. Great long distance pollinators that bring striking color and motion to sunny borders."
   },
   {
     "id": "silvery_checkerspot",
     "commonName": "Silvery Checkerspot",
     "scientificName": "Chlosyne nycteis",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/silvery_checkerspot.webp",
-    "description": "Small checkered orange and black butterfly with bright silver-white crescents on the underside of its wings. Pollinates summer blooms and supports local bird populations."
+    "description": "Small checkered orange and black butterfly with bright silver white crescents on the underside of its wings. Pollinates summer blooms and supports local bird populations."
   },
   {
     "id": "wavy_lined_emerald",
@@ -74,27 +74,69 @@
     "commonName": "Goldenrod Soldier Beetle",
     "scientificName": "Chauliognathus pennsylvanicus",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp",
-    "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft-bodied garden pests like aphids and beetle grubs."
+    "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft bodied garden pests like aphids and beetle grubs."
   },
   {
     "id": "pearl_crescent",
     "commonName": "Pearl Crescent",
     "scientificName": "Phyciodes tharos",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/pearl_crescent.webp",
-    "description": "Small, fast-flying orange butterfly with dark wing edges that thrives in late-season meadows. Keeps pollination going into autumn and feeds insect-eating birds."
+    "description": "Small, fast flying orange butterfly with dark wing edges that thrives in late season meadows. Keeps pollination going into autumn and feeds insect eating birds."
   },
   {
     "id": "cloudless_sulphur",
     "commonName": "Cloudless Sulphur",
     "scientificName": "Phoebis sennae",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/cloudless_sulphur.webp",
-    "description": "Large, bright lemon-yellow butterfly that glides briskly across sunny open spaces. Adds warm color to late-summer yards and supports healthy pollinator corridors."
+    "description": "Large, bright lemon yellow butterfly that glides briskly across sunny open spaces. Adds warm color to late summer yards and supports healthy pollinator corridors."
+  },
+  {
+    "id": "sleepy_orange",
+    "commonName": "Sleepy Orange",
+    "scientificName": "Abaeis nicippe",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/sleepy_orange.webp",
+    "description": "Vibrant orange butterfly with dark borders that stays active well into autumn. A steady low flying pollinator that adds warm color to sunny borders and supports local songbirds."
   },
   {
     "id": "native_wasps",
     "commonName": "Native Pollinating Wasps",
     "scientificName": "Hymenoptera spp.",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/native_wasps.webp",
-    "description": "Mostly solitary, non-aggressive insects that visit flat and umbel-style blooms for nectar. Many hunt caterpillars and garden pests to feed their young."
+    "description": "Mostly solitary, non aggressive insects that visit flat and globe style blooms for nectar. Many hunt caterpillars and garden pests to feed their young, providing free natural pest control."
+  },
+  {
+    "id": "hummingbird_clearwing",
+    "commonName": "Hummingbird Clearwing Moth",
+    "scientificName": "Hemaris thysbe",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/hummingbird_clearwing.webp",
+    "description": "Day flying moth with clear wing panes that hovers in midair just like a tiny hummingbird. Reaches deep tubular blooms to pollinate flowers that shorter tongued insects cannot access."
+  },
+  {
+    "id": "green_sweat_bee",
+    "commonName": "Green Sweat Bee",
+    "scientificName": "Agapostemon spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/green_sweat_bee.webp",
+    "description": "Brilliant metallic emerald native bee that nests harmlessly in bare soil. A gentle, hardworking pollinator that boosts fruit and seed production across gardens and meadows."
+  },
+  {
+    "id": "long_horned_bee",
+    "commonName": "Long-horned Bee",
+    "scientificName": "Melissodes spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/long_horned_bee.webp",
+    "description": "Fuzzy native solitary bee named for the males extra long antennae. Males often sleep right inside open flower heads at night, and females are powerhouse pollen collectors."
+  },
+  {
+    "id": "rattlesnake_master_borer",
+    "commonName": "Rattlesnake Master Borer Moth",
+    "scientificName": "Papaipema eryngii",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/rattlesnake_master_borer.webp",
+    "description": "Rare native moth that depends completely on healthy prairie remnants to survive. Supporting its habitat helps protect one of North America's most specialized and declining insects."
+  },
+  {
+    "id": "glorious_flower_moth",
+    "commonName": "Glorious Flower Moth",
+    "scientificName": "Schinia gloriosa",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/glorious_flower_moth.webp",
+    "description": "Striking pink and olive moth that blends right into purple flower spikes while resting during the day. A harmless native specialist that turns summer blooms into food for birds and bats."
   }
 ]
