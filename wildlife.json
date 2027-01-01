@@ -57,10 +57,10 @@
   },
   {
     "id": "long_horned_bee",
-    "commonName": "Long-horned Bee",
-    "scientificName": "Melissodes spp.",
+    "commonName": "Common Long-horned Bee",
+    "scientificName": "Melissodes communis",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/long_horned_bee.webp",
-    "description": "Fuzzy native solitary bee named for the males extra long antennae. Males often sleep right inside open flower heads at night, and females are powerhouse pollen collectors."
+    "description": "Widespread solitary native bee found across the continental United States. Males carry antennae that reach back to their abdomen and often sleep on flower heads or stems at night, while females are hardworking pollen collectors."
   },
   {
     "id": "american_goldfinch",
