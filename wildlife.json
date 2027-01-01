@@ -75,5 +75,26 @@
     "scientificName": "Chauliognathus pennsylvanicus",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp",
     "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft-bodied garden pests like aphids and beetle grubs."
+  },
+  {
+    "id": "pearl_crescent",
+    "commonName": "Pearl Crescent",
+    "scientificName": "Phyciodes tharos",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/pearl_crescent.webp",
+    "description": "Small, fast-flying orange butterfly with dark wing edges that thrives in late-season meadows. Keeps pollination going into autumn and feeds insect-eating birds."
+  },
+  {
+    "id": "cloudless_sulphur",
+    "commonName": "Cloudless Sulphur",
+    "scientificName": "Phoebis sennae",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/cloudless_sulphur.webp",
+    "description": "Large, bright lemon-yellow butterfly that glides briskly across sunny open spaces. Adds warm color to late-summer yards and supports healthy pollinator corridors."
+  },
+  {
+    "id": "native_wasps",
+    "commonName": "Native Pollinating Wasps",
+    "scientificName": "Hymenoptera spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/native_wasps.webp",
+    "description": "Mostly solitary, non-aggressive insects that visit flat and umbel-style blooms for nectar. Many hunt caterpillars and garden pests to feed their young."
   }
 ]
