@@ -29,10 +29,7 @@
     "defaultFrostSensitive": false,
     "badgeColorHex": "#C084FC",
     "varieties": [
-      {
-        "id": "regular",
-        "name": "Regular"
-      }
+      { "id": "regular", "name": "Regular" }
     ]
   },
   {
@@ -65,10 +62,7 @@
     "defaultFrostSensitive": false,
     "badgeColorHex": "#F97316",
     "varieties": [
-      {
-        "id": "regular",
-        "name": "Regular"
-      },
+      { "id": "regular", "name": "Regular" },
       {
         "id": "arizona_sun",
         "name": "Arizona Sun",
@@ -113,10 +107,7 @@
     "defaultFrostSensitive": false,
     "badgeColorHex": "#FACC15",
     "varieties": [
-      {
-        "id": "regular",
-        "name": "Regular"
-      }
+      { "id": "regular", "name": "Regular" }
     ]
   },
   {
@@ -149,10 +140,7 @@
     "defaultFrostSensitive": false,
     "badgeColorHex": "#F472B6",
     "varieties": [
-      {
-        "id": "regular",
-        "name": "Regular"
-      }
+      { "id": "regular", "name": "Regular" }
     ]
   },
   {
@@ -185,10 +173,7 @@
     "defaultFrostSensitive": false,
     "badgeColorHex": "#FB923C",
     "varieties": [
-      {
-        "id": "regular",
-        "name": "Regular"
-      }
+      { "id": "regular", "name": "Regular" }
     ]
   },
   {
@@ -221,10 +206,7 @@
     "defaultFrostSensitive": false,
     "badgeColorHex": "#EC4899",
     "varieties": [
-      {
-        "id": "regular",
-        "name": "Regular"
-      }
+      { "id": "regular", "name": "Regular" }
     ]
   },
   {
@@ -257,10 +239,271 @@
     "defaultFrostSensitive": false,
     "badgeColorHex": "#E2E8F0",
     "varieties": [
-      {
-        "id": "regular",
-        "name": "Regular"
-      }
+      { "id": "regular", "name": "Regular" }
+    ]
+  },
+  {
+    "id": "black_eyed_susan",
+    "commonName": "Black-Eyed Susan",
+    "scientificName": "Rudbeckia hirta",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_black_eyed_susan.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/black_eyed_susan.webp",
+    "description": "Classic golden yellow petals with dark centers that fill early to mid summer meadows and feed songbirds later.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast", "Southwest", "West"],
+    "isAggressive": false,
+    "aggressiveNote": "Short lived perennial or biennial that reseeds in bare spots; easy to thin.",
+    "wildlifeSummary": "Bees, butterflies, goldfinches",
+    "wildlifeIds": ["bumblebee", "swallowtail_butterfly", "silvery_checkerspot", "wavy_lined_emerald", "american_goldfinch"],
+    "sunExposure": "Full sun",
+    "soilMoisture": "Well draining, dry to medium",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 18,
+    "matureHeight": "24-36 in",
+    "matureWidth": "12-24 in",
+    "plantingDepth": "Surface (press in)",
+    "germinationDays": "10-21 days",
+    "bloomWindow": "Early summer to fall",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Press seeds into bare soil. Fall sow outdoors or chill for 30 days.",
+    "careNote": "Skip fertilizer. Drought tough once established and leave seed heads for birds.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#EAB308",
+    "varieties": [
+      { "id": "regular", "name": "Regular" }
+    ]
+  },
+  {
+    "id": "wild_bergamot",
+    "commonName": "Wild Bergamot",
+    "scientificName": "Monarda fistulosa",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_wild_bergamot.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/wild_bergamot.webp",
+    "description": "Lavender mint blooms that act as a magnet for bumblebees, swallowtails, and summer pollinators.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast", "Southwest", "West"],
+    "isAggressive": false,
+    "aggressiveNote": "Spreads moderately by runners in rich soil; easy to divide every few years.",
+    "wildlifeSummary": "Bees, butterflies",
+    "wildlifeIds": ["bumblebee", "swallowtail_butterfly"],
+    "sunExposure": "Full sun to partial sun",
+    "soilMoisture": "Well draining, dry to medium",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 24,
+    "matureHeight": "24-48 in",
+    "matureWidth": "24-36 in",
+    "plantingDepth": "Surface (press in)",
+    "germinationDays": "14-28 days",
+    "bloomWindow": "Mid summer to late summer",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Surface sow in fall or chill seeds for 30 days.",
+    "careNote": "Skip fertilizer. Give good airflow to cut down on powdery mildew.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#A855F7",
+    "varieties": [
+      { "id": "regular", "name": "Regular" }
+    ]
+  },
+  {
+    "id": "aromatic_aster",
+    "commonName": "Aromatic Aster",
+    "scientificName": "Symphyotrichum oblongifolium",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_aromatic_aster.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/aromatic_aster.webp",
+    "description": "Compact mounding purple blooms with fragrant foliage that close out late fall for monarchs and bees.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast", "Southwest"],
+    "isAggressive": false,
+    "aggressiveNote": "Tidy clumps that stay put better than many tall asters.",
+    "wildlifeSummary": "Monarchs, bees, butterflies",
+    "wildlifeIds": ["monarch_butterfly", "bumblebee", "pearl_crescent"],
+    "sunExposure": "Full sun",
+    "soilMoisture": "Well draining, dry to medium",
+    "hardinessZones": "Zones 3 to 8",
+    "spacingInches": 24,
+    "matureHeight": "18-36 in",
+    "matureWidth": "24-36 in",
+    "plantingDepth": "Surface (press in)",
+    "germinationDays": "14-28 days",
+    "bloomWindow": "Fall",
+    "coldStratification": "60 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Press onto bare soil in fall or chill for 60 days.",
+    "careNote": "Skip fertilizer. Pinch in early summer if you want an even tighter dome.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#8B5CF6",
+    "varieties": [
+      { "id": "regular", "name": "Regular" }
+    ]
+  },
+  {
+    "id": "sky_blue_aster",
+    "commonName": "Sky Blue Aster",
+    "scientificName": "Symphyotrichum oolentangiense",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_sky_blue_aster.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/sky_blue_aster.webp",
+    "description": "Airy sprays of soft blue violet flowers that keep late season nectar flowing for migrating butterflies.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast", "Southwest"],
+    "isAggressive": false,
+    "aggressiveNote": "Clump forming with light reseeding; easy to manage.",
+    "wildlifeSummary": "Monarchs, bees, butterflies",
+    "wildlifeIds": ["monarch_butterfly", "bumblebee", "pearl_crescent"],
+    "sunExposure": "Full sun to partial sun",
+    "soilMoisture": "Well draining, dry to medium",
+    "hardinessZones": "Zones 3 to 8",
+    "spacingInches": 18,
+    "matureHeight": "24-36 in",
+    "matureWidth": "18-24 in",
+    "plantingDepth": "Surface (press in)",
+    "germinationDays": "14-28 days",
+    "bloomWindow": "Late summer to fall",
+    "coldStratification": "60 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Surface sow in fall or chill for 60 days.",
+    "careNote": "Skip fertilizer. Handles lean clay and dry edges well.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#60A5FA",
+    "varieties": [
+      { "id": "regular", "name": "Regular" }
+    ]
+  },
+  {
+    "id": "rattlesnake_master",
+    "commonName": "Rattlesnake Master",
+    "scientificName": "Eryngium yuccifolium",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_rattlesnake_master.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/rattlesnake_master.webp",
+    "description": "Yucca like leaves and silvery globe flower heads that pull huge numbers of native wasps, beetles, and butterflies.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Southwest"],
+    "isAggressive": false,
+    "aggressiveNote": "Taprooted and slow to spread; stays in place.",
+    "wildlifeSummary": "Wasps, beetles, butterflies",
+    "wildlifeIds": ["native_wasps", "goldenrod_soldier_beetle", "swallowtail_butterfly"],
+    "sunExposure": "Full sun",
+    "soilMoisture": "Well draining, dry to medium",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 24,
+    "matureHeight": "36-60 in",
+    "matureWidth": "24-36 in",
+    "plantingDepth": "1/8 in",
+    "germinationDays": "14-30 days",
+    "bloomWindow": "Mid summer to late summer",
+    "coldStratification": "60 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Sow lightly in fall or chill for 60 days.",
+    "careNote": "Skip fertilizer. Deep taproot hates being moved once established.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#94A3B8",
+    "varieties": [
+      { "id": "regular", "name": "Regular" }
+    ]
+  },
+  {
+    "id": "blazing_star",
+    "commonName": "Blazing Star",
+    "scientificName": "Liatris spicata",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_blazing_star.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/blazing_star.webp",
+    "description": "Tall purple flower wands that act as a late summer beacon for monarchs, swallowtails, and bees.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast"],
+    "isAggressive": false,
+    "aggressiveNote": "Corm based clumps stay tidy with very little creep.",
+    "wildlifeSummary": "Monarchs, butterflies, bees",
+    "wildlifeIds": ["monarch_butterfly", "swallowtail_butterfly", "bumblebee"],
+    "sunExposure": "Full sun",
+    "soilMoisture": "Medium to moist",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 18,
+    "matureHeight": "24-48 in",
+    "matureWidth": "12-18 in",
+    "plantingDepth": "1/4 in",
+    "germinationDays": "14-28 days",
+    "bloomWindow": "Mid summer to fall",
+    "coldStratification": "60 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Cover lightly in fall or chill for 60 days.",
+    "careNote": "Skip fertilizer. Leave stalks standing until spring for overwintering insects.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#C026D3",
+    "varieties": [
+      { "id": "regular", "name": "Regular" }
+    ]
+  },
+  {
+    "id": "partridge_pea",
+    "commonName": "Partridge Pea",
+    "scientificName": "Chamaecrista fasciculata",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_partridge_pea.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/partridge_pea.webp",
+    "description": "Fast establishing native annual with ferny leaves and bright yellow blooms that feeds sulphur butterflies and bees.",
+    "category": "Annual",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast", "Southwest"],
+    "isAggressive": false,
+    "aggressiveNote": "Self seeds readily in open soil, which is helpful on bare slopes and easy to pull in beds.",
+    "wildlifeSummary": "Sulphurs, bees",
+    "wildlifeIds": ["cloudless_sulphur", "bumblebee"],
+    "sunExposure": "Full sun",
+    "soilMoisture": "Well draining, dry to medium",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 12,
+    "matureHeight": "18-36 in",
+    "matureWidth": "12-24 in",
+    "plantingDepth": "1/4 in",
+    "germinationDays": "10-21 days",
+    "bloomWindow": "Mid summer to fall",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Sow 1/4 in deep in spring or fall.",
+    "careNote": "Skip fertilizer. Fixes nitrogen in poor soil and handles heat well.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#FDE047",
+    "varieties": [
+      { "id": "regular", "name": "Regular" }
+    ]
+  },
+  {
+    "id": "joe_pye_weed",
+    "commonName": "Joe-Pye Weed",
+    "scientificName": "Eutrochium fistulosum",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_joe_pye_weed.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/joe_pye_weed.webp",
+    "description": "Towering dusty rose flower heads for the back of moist borders, drawing monarchs, swallowtails, and bees.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast"],
+    "isAggressive": false,
+    "aggressiveNote": "Forms big sturdy clumps rather than running aggressively.",
+    "wildlifeSummary": "Monarchs, butterflies, bees",
+    "wildlifeIds": ["monarch_butterfly", "swallowtail_butterfly", "bumblebee"],
+    "sunExposure": "Full sun to partial sun",
+    "soilMoisture": "Moist to wet",
+    "hardinessZones": "Zones 4 to 9",
+    "spacingInches": 36,
+    "matureHeight": "48-84 in",
+    "matureWidth": "24-48 in",
+    "plantingDepth": "Surface (press in)",
+    "germinationDays": "14-28 days",
+    "bloomWindow": "Late summer to fall",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Surface sow in moist soil in fall or chill for 30 days.",
+    "careNote": "Skip fertilizer. Cut back in early spring once stems are dry.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#D946EF",
+    "varieties": [
+      { "id": "regular", "name": "Regular" }
     ]
   }
 ]
