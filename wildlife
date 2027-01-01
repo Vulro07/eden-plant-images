@@ -1,0 +1,44 @@
+[
+  {
+    "id": "monarch_butterfly",
+    "commonName": "Monarch Butterfly",
+    "scientificName": "Danaus plexippus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/monarch_butterfly.webp",
+    "description": "Migratory orange and black butterfly. Lays eggs only on milkweed and relies on late summer and fall nectar plants like goldenrod to fuel migration."
+  },
+  {
+    "id": "red_milkweed_beetle",
+    "commonName": "Red Milkweed Beetle",
+    "scientificName": "Tetraopes tetrophthalmus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/red_milkweed_beetle.webp",
+    "description": "Red beetle with black spots that lives almost entirely on milkweed. Adults chew leaves and flowers while larvae feed on the roots underground."
+  },
+  {
+    "id": "large_milkweed_bug",
+    "commonName": "Large Milkweed Bug",
+    "scientificName": "Oncopeltus fasciatus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/large_milkweed_bug.webp",
+    "description": "Bright orange and black bug that clusters on milkweed seed pods in late summer and fall. Feeds mainly on the seeds without hurting established plants."
+  },
+  {
+    "id": "bumblebee",
+    "commonName": "Bumblebee",
+    "scientificName": "Bombus spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/bumblebee.webp",
+    "description": "Heavy fuzzy native bees that collect high value nectar and pollen from summer through fall. Important generalist pollinators for coneflowers, goldenrod, and milkweed."
+  },
+  {
+    "id": "american_goldfinch",
+    "commonName": "American Goldfinch",
+    "scientificName": "Spinus tristis",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/american_goldfinch.webp",
+    "description": "Small bright yellow songbird that relies heavily on dried seed heads from purple coneflower and blanket flower through fall and winter."
+  },
+  {
+    "id": "swallowtail_butterfly",
+    "commonName": "Swallowtail Butterfly",
+    "scientificName": "Papilio spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/swallowtail_butterfly.webp",
+    "description": "Large tailed butterflies that feed eagerly on nectar from coneflowers, blanket flower, and milkweed blooms."
+  }
+]
