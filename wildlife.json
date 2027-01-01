@@ -35,11 +35,32 @@
     "description": "Fuzzy orange, black, and white caterpillar that grows into a soft gray winged moth. Adds biodiversity to native spaces and turns tough leaf matter into food for the broader ecosystem."
   },
   {
+    "id": "swamp_milkweed_leaf_beetle",
+    "commonName": "Swamp Milkweed Leaf Beetle",
+    "scientificName": "Labidomera clivicollis",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/swamp_milkweed_leaf_beetle.webp",
+    "description": "Rounded orange and black beetle that stores plant toxins just like a monarch caterpillar. Adds striking color to sunny habitats and rarely causes lasting harm to mature clumps."
+  },
+  {
     "id": "bumblebee",
     "commonName": "Bumblebee",
     "scientificName": "Bombus spp.",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/bumblebee.webp",
     "description": "Fuzzy, heavy bodied native bee that can fly in cooler, cloudier weather than honeybees. Uses buzz pollination to shake pollen loose, making it one of the most efficient pollinators for gardens and crops."
+  },
+  {
+    "id": "green_sweat_bee",
+    "commonName": "Green Sweat Bee",
+    "scientificName": "Agapostemon spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/green_sweat_bee.webp",
+    "description": "Brilliant metallic emerald native bee that nests harmlessly in bare soil. A gentle, hardworking pollinator that boosts fruit and seed production across gardens and meadows."
+  },
+  {
+    "id": "long_horned_bee",
+    "commonName": "Long-horned Bee",
+    "scientificName": "Melissodes spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/long_horned_bee.webp",
+    "description": "Fuzzy native solitary bee named for the males extra long antennae. Males often sleep right inside open flower heads at night, and females are powerhouse pollen collectors."
   },
   {
     "id": "american_goldfinch",
@@ -49,6 +70,20 @@
     "description": "Bright yellow songbird that brings lively movement and birdsong to a yard year round. Feeds mostly on seeds, helping naturally clean up spent flower heads through fall and winter."
   },
   {
+    "id": "ruby_throated_hummingbird",
+    "commonName": "Ruby-throated Hummingbird",
+    "scientificName": "Archilochus colubris",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/ruby_throated_hummingbird.webp",
+    "description": "Tiny iridescent bird that beats its wings about 50 times a second and hovers effortlessly in midair. Pollinates deep tubular summer blooms while snapping up small flying insects for protein."
+  },
+  {
+    "id": "northern_bobwhite",
+    "commonName": "Northern Bobwhite",
+    "scientificName": "Colinus virginianus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/northern_bobwhite.webp",
+    "description": "Ground dwelling native quail known for its clear whistling call across open meadows and brushy edges. Eats weed seeds and crop pests while relying on dense native cover to raise chicks."
+  },
+  {
     "id": "swallowtail_butterfly",
     "commonName": "Swallowtail Butterfly",
     "scientificName": "Papilio spp.",
@@ -56,25 +91,18 @@
     "description": "Large, graceful tailed butterflies that glide easily between blooms. Great long distance pollinators that bring striking color and motion to sunny borders."
   },
   {
+    "id": "great_spangled_fritillary",
+    "commonName": "Great Spangled Fritillary",
+    "scientificName": "Speyeria cybele",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_spangled_fritillary.webp",
+    "description": "Large, bright orange butterfly with black spotting and metallic silver patches under its wings. A powerhouse summer pollinator that brings bold motion to open borders and meadows."
+  },
+  {
     "id": "silvery_checkerspot",
     "commonName": "Silvery Checkerspot",
     "scientificName": "Chlosyne nycteis",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/silvery_checkerspot.webp",
     "description": "Small checkered orange and black butterfly with bright silver white crescents on the underside of its wings. Pollinates summer blooms and supports local bird populations."
-  },
-  {
-    "id": "wavy_lined_emerald",
-    "commonName": "Wavy-lined Emerald",
-    "scientificName": "Synchlora aerata",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/wavy_lined_emerald.webp",
-    "description": "Delicate green moth whose tiny caterpillar glues fresh flower petals onto its own back as moving camouflage. A harmless native species that adds rare ecological interest and feeds small songbirds."
-  },
-  {
-    "id": "goldenrod_soldier_beetle",
-    "commonName": "Goldenrod Soldier Beetle",
-    "scientificName": "Chauliognathus pennsylvanicus",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp",
-    "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft bodied garden pests like aphids and beetle grubs."
   },
   {
     "id": "pearl_crescent",
@@ -98,11 +126,18 @@
     "description": "Vibrant orange butterfly with dark borders that stays active well into autumn. A steady low flying pollinator that adds warm color to sunny borders and supports local songbirds."
   },
   {
-    "id": "native_wasps",
-    "commonName": "Native Pollinating Wasps",
-    "scientificName": "Hymenoptera spp.",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/native_wasps.webp",
-    "description": "Mostly solitary, non aggressive insects that visit flat and globe style blooms for nectar. Many hunt caterpillars and garden pests to feed their young, providing free natural pest control."
+    "id": "little_yellow_butterfly",
+    "commonName": "Little Yellow Butterfly",
+    "scientificName": "Pyrisitia lisa",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/little_yellow_butterfly.webp",
+    "description": "Small, briskly flying lemon yellow butterfly that flutters low across open meadows. Helps pollinate sunny summer blooms and thrives in warm southern and central landscapes."
+  },
+  {
+    "id": "wavy_lined_emerald",
+    "commonName": "Wavy-lined Emerald",
+    "scientificName": "Synchlora aerata",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/wavy_lined_emerald.webp",
+    "description": "Delicate green moth whose tiny caterpillar glues fresh flower petals onto its own back as moving camouflage. A harmless native species that adds rare ecological interest and feeds small songbirds."
   },
   {
     "id": "hummingbird_clearwing",
@@ -112,18 +147,39 @@
     "description": "Day flying moth with clear wing panes that hovers in midair just like a tiny hummingbird. Reaches deep tubular blooms to pollinate flowers that shorter tongued insects cannot access."
   },
   {
-    "id": "green_sweat_bee",
-    "commonName": "Green Sweat Bee",
-    "scientificName": "Agapostemon spp.",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/green_sweat_bee.webp",
-    "description": "Brilliant metallic emerald native bee that nests harmlessly in bare soil. A gentle, hardworking pollinator that boosts fruit and seed production across gardens and meadows."
+    "id": "hermit_sphinx_moth",
+    "commonName": "Hermit Sphinx Moth",
+    "scientificName": "Lintneria eremitus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/hermit_sphinx_moth.webp",
+    "description": "Large brown and gray hawk moth that flies at dusk and hovers at deep flowers. An effective nighttime pollinator that links native gardens to local bat and bird food webs."
   },
   {
-    "id": "long_horned_bee",
-    "commonName": "Long-horned Bee",
-    "scientificName": "Melissodes spp.",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/long_horned_bee.webp",
-    "description": "Fuzzy native solitary bee named for the males extra long antennae. Males often sleep right inside open flower heads at night, and females are powerhouse pollen collectors."
+    "id": "gaillardia_flower_moth",
+    "commonName": "Gaillardia Flower Moth",
+    "scientificName": "Schinia masoni",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/gaillardia_flower_moth.webp",
+    "description": "Small specialist moth whose crimson and yellow wings disappear completely when resting on matching blooms. A harmless native species that supports insect eating birds and bats."
+  },
+  {
+    "id": "glorious_flower_moth",
+    "commonName": "Glorious Flower Moth",
+    "scientificName": "Schinia gloriosa",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/glorious_flower_moth.webp",
+    "description": "Striking pink and olive moth that blends right into purple flower spikes while resting during the day. A harmless native specialist that turns summer blooms into food for birds and bats."
+  },
+  {
+    "id": "three_lined_flower_moth",
+    "commonName": "Three-lined Flower Moth",
+    "scientificName": "Schinia trifascia",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/three_lined_flower_moth.webp",
+    "description": "Olive gray moth marked with three pale crossbands that rests hidden among late summer flower clusters. A harmless specialist that adds biodiversity to damp meadows and borders."
+  },
+  {
+    "id": "liatris_borer_moth",
+    "commonName": "Liatris Borer Moth",
+    "scientificName": "Carmenta anthracipennis",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/liatris_borer_moth.webp",
+    "description": "Slender clearwing moth that mimics a wasp to stay safe from predators during the day. Depends directly on established native prairie clumps to complete its life cycle."
   },
   {
     "id": "rattlesnake_master_borer",
@@ -133,10 +189,31 @@
     "description": "Rare native moth that depends completely on healthy prairie remnants to survive. Supporting its habitat helps protect one of North America's most specialized and declining insects."
   },
   {
-    "id": "glorious_flower_moth",
-    "commonName": "Glorious Flower Moth",
-    "scientificName": "Schinia gloriosa",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/glorious_flower_moth.webp",
-    "description": "Striking pink and olive moth that blends right into purple flower spikes while resting during the day. A harmless native specialist that turns summer blooms into food for birds and bats."
+    "id": "goldenrod_soldier_beetle",
+    "commonName": "Goldenrod Soldier Beetle",
+    "scientificName": "Chauliognathus pennsylvanicus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp",
+    "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft bodied garden pests like aphids and beetle grubs."
+  },
+  {
+    "id": "native_wasps",
+    "commonName": "Native Pollinating Wasps",
+    "scientificName": "Hymenoptera spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/native_wasps.webp",
+    "description": "Mostly solitary, non aggressive insects that visit flat and globe style blooms for nectar. Many hunt caterpillars and garden pests to feed their young, providing free natural pest control."
+  },
+  {
+    "id": "goldenrod_crab_spider",
+    "commonName": "Goldenrod Crab Spider",
+    "scientificName": "Misumena vatia",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_crab_spider.webp",
+    "description": "Harmless flower dwelling spider that slowly shifts color between white and yellow to blend into petals. Helps keep fly and pest populations in check without spinning messy webs."
+  },
+  {
+    "id": "jagged_ambush_bug",
+    "commonName": "Jagged Ambush Bug",
+    "scientificName": "Phymata spp.",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/jagged_ambush_bug.webp",
+    "description": "Tiny, angular camouflaged predator that waits quietly inside flower clusters to grab passing flies and beetles. A fascinating natural pest controller with no interest in bothering people."
   }
 ]
