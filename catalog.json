@@ -146,5 +146,107 @@
         "name": "Regular"
       }
     ]
+  },
+  {
+    "id": "butterfly_weed",
+    "commonName": "Butterfly Weed",
+    "scientificName": "Asclepias tuberosa",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_butterfly_weed.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/butterfly_weed.webp",
+    "description": "Bright orange flower clusters on a tidy taprooted perennial. Great monarch and butterfly plant for dry, sunny beds.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast", "Southwest"],
+    "isAggressive": false,
+    "aggressiveNote": "Stays in a single taprooted clump without creeping. Pollinator value is high with almost no spread risk.",
+    "sunExposure": "Full sun",
+    "soilMoisture": "Well draining, dry",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 18,
+    "matureHeight": "18-30 in",
+    "matureWidth": "12-18 in",
+    "plantingDepth": "1/4 in",
+    "germinationDays": "14-28 days",
+    "bloomWindow": "Summer",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Sow 1/4 in deep in dry soil. Fall sow outdoors or chill seeds in a damp paper towel for 30 days.",
+    "careNote": "Skip fertilizer. Deep taproot hates soggy winter soil and does not like being moved once established.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#FB923C",
+    "varieties": [
+      {
+        "id": "regular",
+        "name": "Regular"
+      }
+    ]
+  },
+  {
+    "id": "swamp_milkweed",
+    "commonName": "Swamp Milkweed",
+    "scientificName": "Asclepias incarnata",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_swamp_milkweed.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/swamp_milkweed.webp",
+    "description": "Upright rose pink clusters with vanilla scent for moist borders, rain gardens, and clay that holds water.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast"],
+    "isAggressive": false,
+    "aggressiveNote": "Clump forming and easy to contain. Strong monarch host without the aggressive running of common milkweed.",
+    "sunExposure": "Full sun to partial sun",
+    "soilMoisture": "Moist to wet",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 24,
+    "matureHeight": "36-60 in",
+    "matureWidth": "24-36 in",
+    "plantingDepth": "1/8 in",
+    "germinationDays": "10-21 days",
+    "bloomWindow": "Mid summer to late summer",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Press lightly into moist soil. Fall sow outdoors or chill seeds for 30 days.",
+    "careNote": "Skip fertilizer. Keep soil evenly moist to wet during establishment and dry spells.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#EC4899",
+    "varieties": [
+      {
+        "id": "regular",
+        "name": "Regular"
+      }
+    ]
+  },
+  {
+    "id": "whorled_milkweed",
+    "commonName": "Whorled Milkweed",
+    "scientificName": "Asclepias verticillata",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/icon_whorled_milkweed.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/whorled_milkweed.webp",
+    "description": "Fine thread like leaves and white blooms for dry meadows, sunny edges, and monarchs.",
+    "category": "Perennial",
+    "isNative": true,
+    "nativeRegions": ["Southeast", "Midwest", "Northeast", "Southwest"],
+    "isAggressive": false,
+    "aggressiveNote": "Spreads slowly by thin rhizomes in loose soil, but stays short and easy to manage compared to common milkweed.",
+    "sunExposure": "Full sun",
+    "soilMoisture": "Well draining, dry to medium",
+    "hardinessZones": "Zones 3 to 9",
+    "spacingInches": 15,
+    "matureHeight": "12-36 in",
+    "matureWidth": "12-24 in",
+    "plantingDepth": "1/8 in",
+    "germinationDays": "14-21 days",
+    "bloomWindow": "Mid summer to fall",
+    "coldStratification": "30 days",
+    "fertilizeIntervalDays": 0,
+    "plantingNote": "Lightly cover in dry to medium soil. Fall sow outdoors or chill for 30 days.",
+    "careNote": "Skip fertilizer. Drought tough once established and good for filling dry gaps.",
+    "defaultFrostSensitive": false,
+    "badgeColorHex": "#E2E8F0",
+    "varieties": [
+      {
+        "id": "regular",
+        "name": "Regular"
+      }
+    ]
   }
 ]
