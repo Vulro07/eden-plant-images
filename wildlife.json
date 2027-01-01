@@ -4,41 +4,76 @@
     "commonName": "Monarch Butterfly",
     "scientificName": "Danaus plexippus",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/monarch_butterfly.webp",
-    "description": "Migratory orange and black butterfly. Lays eggs only on milkweed and relies on late summer and fall nectar plants like goldenrod to fuel migration."
+    "description": "Famous migratory butterfly known for its multi-generation journey thousands of miles south each fall. Pollinates summer and autumn flowers while serving as a flagship indicator of healthy native habitat."
+  },
+  {
+    "id": "queen_butterfly",
+    "commonName": "Queen Butterfly",
+    "scientificName": "Danaus gilippus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/queen_butterfly.webp",
+    "description": "Warm orange relative of the monarch with white spots along its dark borders. Helps pollinate sunny meadow blooms and stays active across warm southern seasons."
   },
   {
     "id": "red_milkweed_beetle",
     "commonName": "Red Milkweed Beetle",
     "scientificName": "Tetraopes tetrophthalmus",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/red_milkweed_beetle.webp",
-    "description": "Red beetle with black spots that lives almost entirely on milkweed. Adults chew leaves and flowers while larvae feed on the roots underground."
+    "description": "Bright red longhorn beetle with black spots that chirps when disturbed. Its bright coloring warns predators away, and it helps keep natural insect food webs balanced without wiping out healthy plants."
   },
   {
     "id": "large_milkweed_bug",
     "commonName": "Large Milkweed Bug",
     "scientificName": "Oncopeltus fasciatus",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/large_milkweed_bug.webp",
-    "description": "Bright orange and black bug that clusters on milkweed seed pods in late summer and fall. Feeds mainly on the seeds without hurting established plants."
+    "description": "Striped orange and black bug often seen clustered together in late summer. Acts as a harmless seed feeder that naturally thins heavy seed loads and adds color and life to wildlife gardens."
+  },
+  {
+    "id": "milkweed_tussock_moth",
+    "commonName": "Milkweed Tussock Moth",
+    "scientificName": "Euchaetes egle",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/milkweed_tussock_moth.webp",
+    "description": "Fuzzy orange, black, and white caterpillar that grows into a soft gray-winged moth. Adds biodiversity to native spaces and turns tough leaf matter into food for the broader ecosystem."
   },
   {
     "id": "bumblebee",
     "commonName": "Bumblebee",
     "scientificName": "Bombus spp.",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/bumblebee.webp",
-    "description": "Heavy fuzzy native bees that collect high value nectar and pollen from summer through fall. Important generalist pollinators for coneflowers, goldenrod, and milkweed."
+    "description": "Fuzzy, heavy-bodied native bee that can fly in cooler, cloudier weather than honeybees. Uses buzz pollination to shake pollen loose, making it one of the most efficient pollinators for gardens and crops."
   },
   {
     "id": "american_goldfinch",
     "commonName": "American Goldfinch",
     "scientificName": "Spinus tristis",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/american_goldfinch.webp",
-    "description": "Small bright yellow songbird that relies heavily on dried seed heads from purple coneflower and blanket flower through fall and winter."
+    "description": "Bright yellow songbird that brings lively movement and birdsong to a yard year-round. Feeds mostly on seeds, helping naturally clean up spent flower heads through fall and winter."
   },
   {
     "id": "swallowtail_butterfly",
     "commonName": "Swallowtail Butterfly",
     "scientificName": "Papilio spp.",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/swallowtail_butterfly.webp",
-    "description": "Large tailed butterflies that feed eagerly on nectar from coneflowers, blanket flower, and milkweed blooms."
+    "description": "Large, graceful tailed butterflies that glide easily between blooms. Great long-distance pollinators that bring striking color and motion to sunny borders."
+  },
+  {
+    "id": "silvery_checkerspot",
+    "commonName": "Silvery Checkerspot",
+    "scientificName": "Chlosyne nycteis",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/silvery_checkerspot.webp",
+    "description": "Small checkered orange and black butterfly with bright silver-white crescents on the underside of its wings. Pollinates summer blooms and supports local bird populations."
+  },
+  {
+    "id": "wavy_lined_emerald",
+    "commonName": "Wavy-lined Emerald",
+    "scientificName": "Synchlora aerata",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/wavy_lined_emerald.webp",
+    "description": "Delicate green moth whose tiny caterpillar glues fresh flower petals onto its own back as moving camouflage. A harmless native species that adds rare ecological interest and feeds small songbirds."
+  },
+  {
+    "id": "goldenrod_soldier_beetle",
+    "commonName": "Goldenrod Soldier Beetle",
+    "scientificName": "Chauliognathus pennsylvanicus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp",
+    "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft-bodied garden pests like aphids and beetle grubs."
   }
 ]
