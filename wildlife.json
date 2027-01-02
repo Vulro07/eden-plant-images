@@ -5,7 +5,7 @@
     "scientificName": "Danaus plexippus",
     "group": "Butterflies",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/monarch_butterfly.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/monarch_butterfly.webp?v=2",
     "description": "Famous migratory butterfly known for its multi generation journey thousands of miles south each fall. Pollinates summer and autumn flowers while serving as a flagship indicator of healthy native habitat."
   },
   {
@@ -14,7 +14,7 @@
     "scientificName": "Danaus gilippus",
     "group": "Butterflies",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/queen_butterfly.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/queen_butterfly.webp?v=2",
     "description": "Warm orange relative of the monarch with white spots along its dark borders. Helps pollinate sunny meadow blooms and stays active across warm southern seasons."
   },
   {
@@ -23,7 +23,7 @@
     "scientificName": "Tetraopes tetrophthalmus",
     "group": "Beetles & Bugs",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/red_milkweed_beetle.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/red_milkweed_beetle.webp?v=2",
     "description": "Bright red longhorn beetle with black spots that chirps when disturbed. Its bright coloring warns predators away, and it helps keep natural insect food webs balanced without wiping out healthy plants."
   },
   {
@@ -32,7 +32,7 @@
     "scientificName": "Oncopeltus fasciatus",
     "group": "Beetles & Bugs",
     "role": "Seed Eater",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/large_milkweed_bug.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/large_milkweed_bug.webp?v=2",
     "description": "Striped orange and black bug often seen clustered together in late summer. Acts as a harmless seed feeder that naturally thins heavy seed loads and adds color and life to wildlife gardens."
   },
   {
@@ -41,7 +41,7 @@
     "scientificName": "Euchaetes egle",
     "group": "Moths",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/milkweed_tussock_moth.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/milkweed_tussock_moth.webp?v=2",
     "description": "Fuzzy orange, black, and white caterpillar that grows into a soft gray winged moth. Adds biodiversity to native spaces and turns tough leaf matter into food for the broader ecosystem."
   },
   {
@@ -50,7 +50,7 @@
     "scientificName": "Labidomera clivicollis",
     "group": "Beetles & Bugs",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/swamp_milkweed_leaf_beetle.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/swamp_milkweed_leaf_beetle.webp?v=2",
     "description": "Rounded orange and black beetle that stores plant toxins just like a monarch caterpillar. Adds striking color to sunny habitats and rarely causes lasting harm to mature clumps."
   },
   {
@@ -59,7 +59,7 @@
     "scientificName": "Bombus spp.",
     "group": "Bees",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/bumblebee.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/bumblebee.webp?v=2",
     "description": "Fuzzy, heavy bodied native bee that can fly in cooler, cloudier weather than honeybees. Uses buzz pollination to shake pollen loose, making it one of the most efficient pollinators for gardens and crops."
   },
   {
@@ -68,7 +68,7 @@
     "scientificName": "Agapostemon spp.",
     "group": "Bees",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/green_sweat_bee.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/green_sweat_bee.webp?v=2",
     "description": "Brilliant metallic emerald native bee that nests harmlessly in bare soil. A gentle, hardworking pollinator that boosts fruit and seed production across gardens and meadows."
   },
   {
@@ -77,7 +77,7 @@
     "scientificName": "Melissodes communis",
     "group": "Bees",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/long_horned_bee.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/long_horned_bee.webp?v=2",
     "description": "Widespread solitary native bee found across the continental United States. Males carry antennae that reach back to their abdomen and often sleep on flower heads or stems at night, while females are hardworking pollen collectors."
   },
   {
@@ -86,7 +86,7 @@
     "scientificName": "Spinus tristis",
     "group": "Birds",
     "role": "Seed Eater",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/american_goldfinch.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/american_goldfinch.webp?v=2",
     "description": "Bright yellow songbird that brings lively movement and birdsong to a yard year round. Feeds mostly on seeds, helping naturally clean up spent flower heads through fall and winter."
   },
   {
@@ -95,7 +95,7 @@
     "scientificName": "Archilochus colubris",
     "group": "Birds",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/ruby_throated_hummingbird.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/ruby_throated_hummingbird.webp?v=2",
     "description": "Tiny iridescent bird that beats its wings about 50 times a second and hovers effortlessly in midair. Pollinates deep tubular summer blooms while snapping up small flying insects for protein."
   },
   {
@@ -104,7 +104,7 @@
     "scientificName": "Colinus virginianus",
     "group": "Birds",
     "role": "Seed Eater",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/northern_bobwhite.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/northern_bobwhite.webp?v=2",
     "description": "Ground dwelling native quail known for its clear whistling call across open meadows and brushy edges. Eats weed seeds and crop pests while relying on dense native cover to raise chicks."
   },
   {
@@ -113,7 +113,7 @@
     "scientificName": "Papilio glaucus",
     "group": "Butterflies",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/eastern_tiger_swallowtail.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/eastern_tiger_swallowtail.webp?v=2",
     "description": "Large, iconic yellow and black striped butterfly with dark tiger bands and graceful tailed hindwings. A strong long distance pollinator that glides between tall summer blooms and woodland edges."
   },
   {
@@ -122,7 +122,7 @@
     "scientificName": "Speyeria cybele",
     "group": "Butterflies",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_spangled_fritillary.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_spangled_fritillary.webp?v=2",
     "description": "Large, bright orange butterfly with black spotting and metallic silver patches under its wings. A powerhouse summer pollinator that brings bold motion to open borders and meadows."
   },
   {
@@ -131,7 +131,7 @@
     "scientificName": "Chlosyne nycteis",
     "group": "Butterflies",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/silvery_checkerspot.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/silvery_checkerspot.webp?v=2",
     "description": "Small checkered orange and black butterfly with bright silver white crescents on the underside of its wings. Pollinates summer blooms and supports local bird populations."
   },
   {
@@ -140,7 +140,7 @@
     "scientificName": "Phyciodes tharos",
     "group": "Butterflies",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/pearl_crescent.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/pearl_crescent.webp?v=2",
     "description": "Small, fast flying orange butterfly with dark wing edges that thrives in late season meadows. Keeps pollination going into autumn and feeds insect eating birds."
   },
   {
@@ -149,7 +149,7 @@
     "scientificName": "Phoebis sennae",
     "group": "Butterflies",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/cloudless_sulphur.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/cloudless_sulphur.webp?v=2",
     "description": "Large, bright lemon yellow butterfly that glides briskly across sunny open spaces. Adds warm color to late summer yards and supports healthy pollinator corridors."
   },
   {
@@ -158,7 +158,7 @@
     "scientificName": "Abaeis nicippe",
     "group": "Butterflies",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/sleepy_orange.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/sleepy_orange.webp?v=2",
     "description": "Vibrant orange butterfly with dark borders that stays active well into autumn. A steady low flying pollinator that adds warm color to sunny borders and supports local songbirds."
   },
   {
@@ -167,7 +167,7 @@
     "scientificName": "Pyrisitia lisa",
     "group": "Butterflies",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/little_yellow_butterfly.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/little_yellow_butterfly.webp?v=2",
     "description": "Small, briskly flying lemon yellow butterfly that flutters low across open meadows. Helps pollinate sunny summer blooms and thrives in warm southern and central landscapes."
   },
   {
@@ -176,7 +176,7 @@
     "scientificName": "Synchlora aerata",
     "group": "Moths",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/wavy_lined_emerald.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/wavy_lined_emerald.webp?v=2",
     "description": "Delicate green moth whose tiny caterpillar glues fresh flower petals onto its own back as moving camouflage. A harmless native species that adds rare ecological interest and feeds small songbirds."
   },
   {
@@ -185,7 +185,7 @@
     "scientificName": "Hemaris thysbe",
     "group": "Moths",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/hummingbird_clearwing.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/hummingbird_clearwing.webp?v=2",
     "description": "Day flying moth with clear wing panes that hovers in midair just like a tiny hummingbird. Reaches deep tubular blooms to pollinate flowers that shorter tongued insects cannot access."
   },
   {
@@ -194,7 +194,7 @@
     "scientificName": "Lintneria eremitus",
     "group": "Moths",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/hermit_sphinx_moth.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/hermit_sphinx_moth.webp?v=2",
     "description": "Large brown and gray hawk moth that flies at dusk and hovers at deep flowers. An effective nighttime pollinator that links native gardens to local bat and bird food webs."
   },
   {
@@ -203,7 +203,7 @@
     "scientificName": "Schinia masoni",
     "group": "Moths",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/gaillardia_flower_moth.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/gaillardia_flower_moth.webp?v=2",
     "description": "Small specialist moth whose crimson and yellow wings disappear completely when resting on matching blooms. A harmless native species that supports insect eating birds and bats."
   },
   {
@@ -212,7 +212,7 @@
     "scientificName": "Schinia sanguinea",
     "group": "Moths",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/bleeding_hearts_flower_moth.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/bleeding_hearts_flower_moth.webp?v=2",
     "description": "Striking deep red and olive moth that blends right into purple blazing star spikes while resting during the day. A harmless native specialist that turns summer blooms into food for birds and bats."
   },
   {
@@ -221,7 +221,7 @@
     "scientificName": "Schinia trifascia",
     "group": "Moths",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/three_lined_flower_moth.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/three_lined_flower_moth.webp?v=2",
     "description": "Olive gray moth marked with three pale crossbands that rests hidden among late summer flower clusters. A harmless specialist that adds biodiversity to damp meadows and borders."
   },
   {
@@ -230,7 +230,7 @@
     "scientificName": "Carmenta anthracipennis",
     "group": "Moths",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/liatris_borer_moth.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/liatris_borer_moth.webp?v=2",
     "description": "Slender clearwing moth that mimics a wasp to stay safe from predators during the day. Depends directly on established native prairie clumps to complete its life cycle."
   },
   {
@@ -239,7 +239,7 @@
     "scientificName": "Papaipema eryngii",
     "group": "Moths",
     "role": "Host Specialist",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/rattlesnake_master_borer.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/rattlesnake_master_borer.webp?v=2",
     "description": "Rare native moth that depends completely on healthy prairie remnants to survive. Supporting its habitat helps protect one of North America's most specialized and declining insects."
   },
   {
@@ -248,7 +248,7 @@
     "scientificName": "Chauliognathus pennsylvanicus",
     "group": "Beetles & Bugs",
     "role": "Pest Control",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp?v=2",
     "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft bodied garden pests like aphids and beetle grubs."
   },
   {
@@ -257,7 +257,7 @@
     "scientificName": "Sphex ichneumoneus",
     "group": "Wasps",
     "role": "Pest Control",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_golden_digger_wasp.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_golden_digger_wasp.webp?v=2",
     "description": "Large, striking orange and black solitary wasp found across most of North America. Despite its dramatic size, it is remarkably gentle around people and helps control grasshoppers and katydids while pollinating late summer blooms."
   },
   {
@@ -266,7 +266,7 @@
     "scientificName": "Sphex pensylvanicus",
     "group": "Wasps",
     "role": "Pest Control",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_black_wasp.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_black_wasp.webp?v=2",
     "description": "Sleek black solitary wasp with shimmering blue violet wings that looks intimidating but ignores quiet observers. Adults sip nectar from flat and globe style flowers while hunting katydids to provision their underground nests."
   },
   {
@@ -275,7 +275,7 @@
     "scientificName": "Eumenes fraternus",
     "group": "Wasps",
     "role": "Pest Control",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/fraternal_potter_wasp.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/fraternal_potter_wasp.webp?v=2",
     "description": "Tiny, non aggressive solitary mason wasp famous for sculpting miniature clay jug nests on twigs. Stocks each pot with garden caterpillars for its young, providing quiet natural pest control."
   },
   {
@@ -284,7 +284,7 @@
     "scientificName": "Scolia dubia",
     "group": "Wasps",
     "role": "Pest Control",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/blue_winged_scoliid_wasp.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/blue_winged_scoliid_wasp.webp?v=2",
     "description": "Dark velvet wasp with blue tinted wings and two bright yellow spots on its abdomen. A docile late summer pollinator whose underground larvae naturally reduce lawn and garden beetle grubs."
   },
   {
@@ -293,7 +293,7 @@
     "scientificName": "Misumena vatia",
     "group": "Spiders",
     "role": "Pest Control",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_crab_spider.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_crab_spider.webp?v=2",
     "description": "Harmless flower dwelling spider that slowly shifts color between white and yellow to blend into petals. Helps keep fly and pest populations in check without spinning messy webs."
   },
   {
@@ -302,7 +302,7 @@
     "scientificName": "Phymata spp.",
     "group": "Beetles & Bugs",
     "role": "Pest Control",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/jagged_ambush_bug.webp",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/jagged_ambush_bug.webp?v=2",
     "description": "Tiny, angular camouflaged predator that waits quietly inside flower clusters to grab passing flies and beetles. A fascinating natural pest controller with no interest in bothering people."
   }
 ]
