@@ -195,7 +195,7 @@
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp",
     "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft bodied garden pests like aphids and beetle grubs."
   },
-{
+  {
     "id": "great_golden_digger_wasp",
     "commonName": "Great Golden Digger Wasp",
     "scientificName": "Sphex ichneumoneus",
@@ -222,7 +222,7 @@
     "scientificName": "Scolia dubia",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/blue_winged_scoliid_wasp.webp",
     "description": "Dark velvet wasp with blue tinted wings and two bright yellow spots on its abdomen. A docile late summer pollinator whose underground larvae naturally reduce lawn and garden beetle grubs."
-  }
+  },
   {
     "id": "goldenrod_crab_spider",
     "commonName": "Goldenrod Crab Spider",
