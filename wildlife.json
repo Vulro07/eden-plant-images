@@ -195,13 +195,34 @@
     "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/goldenrod_soldier_beetle.webp",
     "description": "Slender yellow and black beetle that never stings or bites. Adults are steady pollinators while their underground larvae hunt soft bodied garden pests like aphids and beetle grubs."
   },
-  {
-    "id": "native_wasps",
-    "commonName": "Native Pollinating Wasps",
-    "scientificName": "Hymenoptera spp.",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/native_wasps.webp",
-    "description": "Mostly solitary, non aggressive insects that visit flat and globe style blooms for nectar. Many hunt caterpillars and garden pests to feed their young, providing free natural pest control."
+{
+    "id": "great_golden_digger_wasp",
+    "commonName": "Great Golden Digger Wasp",
+    "scientificName": "Sphex ichneumoneus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_golden_digger_wasp.webp",
+    "description": "Large, striking orange and black solitary wasp found across most of North America. Despite its dramatic size, it is remarkably gentle around people and helps control grasshoppers and katydids while pollinating late summer blooms."
   },
+  {
+    "id": "great_black_wasp",
+    "commonName": "Great Black Wasp",
+    "scientificName": "Sphex pensylvanicus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/great_black_wasp.webp",
+    "description": "Sleek black solitary wasp with shimmering blue violet wings that looks intimidating but ignores quiet observers. Adults sip nectar from flat and globe style flowers while hunting katydids to provision their underground nests."
+  },
+  {
+    "id": "fraternal_potter_wasp",
+    "commonName": "Fraternal Potter Wasp",
+    "scientificName": "Eumenes fraternus",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/fraternal_potter_wasp.webp",
+    "description": "Tiny, non aggressive solitary mason wasp famous for sculpting miniature clay jug nests on twigs. Stocks each pot with garden caterpillars for its young, providing quiet natural pest control."
+  },
+  {
+    "id": "blue_winged_scoliid_wasp",
+    "commonName": "Blue-winged Scoliid Wasp",
+    "scientificName": "Scolia dubia",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/blue_winged_scoliid_wasp.webp",
+    "description": "Dark velvet wasp with blue tinted wings and two bright yellow spots on its abdomen. A docile late summer pollinator whose underground larvae naturally reduce lawn and garden beetle grubs."
+  }
   {
     "id": "goldenrod_crab_spider",
     "commonName": "Goldenrod Crab Spider",
