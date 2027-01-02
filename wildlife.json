@@ -108,13 +108,13 @@
     "description": "Ground dwelling native quail known for its clear whistling call across open meadows and brushy edges. Eats weed seeds and crop pests while relying on dense native cover to raise chicks."
   },
   {
-    "id": "swallowtail_butterfly",
-    "commonName": "Swallowtail Butterfly",
-    "scientificName": "Papilio spp.",
+    "id": "eastern_tiger_swallowtail",
+    "commonName": "Eastern Tiger Swallowtail",
+    "scientificName": "Papilio glaucus",
     "group": "Butterflies",
     "role": "Pollinator",
-    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/swallowtail_butterfly.webp",
-    "description": "Large, graceful tailed butterflies that glide easily between blooms. Great long distance pollinators that bring striking color and motion to sunny borders."
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Vulro07/eden-plant-images/eastern_tiger_swallowtail.webp",
+    "description": "Large, iconic yellow and black striped butterfly with dark tiger bands and graceful tailed hindwings. A strong long distance pollinator that glides between tall summer blooms and woodland edges."
   },
   {
     "id": "great_spangled_fritillary",
